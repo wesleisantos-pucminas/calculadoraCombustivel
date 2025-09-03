@@ -1,4 +1,27 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Calculadora de Combustível
+
+Aplicativo React Native que calcula o percentual entre etanol e gasolina para recomendar o melhor combustível.
+
+## Funcionalidades
+
+- ✅ Interface com Appbar do react-native-paper
+- ✅ Teclado numérico para entrada de valores
+- ✅ Validação de campos obrigatórios e valores zerados
+- ✅ Cálculo do percentual etanol/gasolina
+- ✅ Recomendação automática (≤70% = etanol, >70% = gasolina)
+- ✅ Interface responsiva e amigável
+
+## Tecnologias Utilizadas
+
+- React Native 0.81.1
+- TypeScript
+- React Native Paper (Material Design)
+- React Native Vector Icons
+
+## Regra de Negócio
+
+- Se o percentual for ≤ 70%: recomenda-se usar **etanol**
+- Se o percentual for > 70%: recomenda-se usar **gasolina**
 
 # Getting Started
 
